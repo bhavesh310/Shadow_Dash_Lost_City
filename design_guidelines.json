@@ -1,0 +1,166 @@
+{
+  "identity": {
+    "persona": "E1 - The Anti-AI Designer",
+    "mission": "Create a 'Cyber-Temple' endless runner that fuses ancient ruin aesthetics with high-speed neon futurism. Reject flat 'Material Design' in favor of deep, glowing, immersive glassmorphism.",
+    "principles": [
+      "Fusion over Imitation: Ancient Stone + Neon Holograms.",
+      "Emotion First: The UI should feel 'charged' and 'electric'.",
+      "Content is King: The game canvas is the hero; UI is the HUD on the player's visor.",
+      "Zoom In: UI elements should feel large, tactile, and readable at high speeds.",
+      "Negative Space: Don't clutter the HUD. Only show what matters (Score, Health, Powerups)."
+    ],
+    "anti_patterns": [
+      "No generic 'Bootstrap' grids.",
+      "No flat solid gray backgrounds for panels (Use Glass!).",
+      "No 'Inter' font for headings (Use Orbitron).",
+      "No static buttons (Buttons must glow/pulse on hover)."
+    ]
+  },
+  "typography": {
+    "fonts": {
+      "headings": {
+        "family": "Orbitron, sans-serif",
+        "url": "https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap",
+        "usage": "Main Menu Title, Game Over Screen, High Score Headers",
+        "classes": "font-['Orbitron'] tracking-wider uppercase"
+      },
+      "body": {
+        "family": "Rajdhani, sans-serif",
+        "url": "https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;500;700&display=swap",
+        "usage": "HUD stats, Shop descriptions, Settings, Button text",
+        "classes": "font-['Rajdhani'] tracking-wide"
+      }
+    },
+    "scale": {
+      "h1": "text-6xl md:text-8xl font-black drop-shadow-[0_0_15px_rgba(0,240,255,0.5)]",
+      "h2": "text-4xl md:text-5xl font-bold",
+      "h3": "text-2xl md:text-3xl font-bold text-accent",
+      "body": "text-lg md:text-xl font-medium",
+      "hud": "text-3xl md:text-4xl font-bold tabular-nums"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "void": "#050505",
+        "overlay": "rgba(5, 5, 10, 0.85)"
+      },
+      "primary": {
+        "neon_blue": "#00F0FF",
+        "glow_blue": "rgba(0, 240, 255, 0.6)"
+      },
+      "secondary": {
+        "neon_purple": "#BD00FF",
+        "glow_purple": "rgba(189, 0, 255, 0.6)"
+      },
+      "accent": {
+        "hot_pink": "#FF0099",
+        "glow_pink": "rgba(255, 0, 153, 0.6)"
+      },
+      "status": {
+        "success": "#00FF9D",
+        "warning": "#FFD600",
+        "danger": "#FF3B30"
+      },
+      "glass": {
+        "surface": "rgba(0, 0, 0, 0.4)",
+        "border": "rgba(255, 255, 255, 0.1)",
+        "highlight": "rgba(255, 255, 255, 0.05)"
+      }
+    },
+    "gradients": {
+      "cyber_fade": "linear-gradient(180deg, rgba(5,5,5,0) 0%, #050505 100%)",
+      "neon_border": "linear-gradient(90deg, transparent, #00F0FF, transparent)"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "relative overflow-hidden bg-primary/10 border border-primary/50 text-primary hover:bg-primary/20 hover:border-primary hover:shadow-[0_0_20px_rgba(0,240,255,0.4)] transition-all duration-300 uppercase tracking-widest clip-path-polygon-[10%_0,100%_0,100%_70%,90%_100%,0_100%,0_30%]",
+      "secondary": "bg-transparent border border-white/20 text-white/80 hover:bg-white/5 hover:text-white hover:border-white/50 transition-all uppercase tracking-wider",
+      "icon_btn": "p-3 rounded-full bg-black/40 border border-white/10 hover:bg-primary/20 hover:border-primary hover:text-primary transition-all backdrop-blur-md"
+    },
+    "cards": {
+      "glass_panel": "bg-black/60 backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.5)] rounded-xl p-6",
+      "hud_panel": "bg-black/20 backdrop-blur-md border border-white/5 rounded-lg p-2"
+    },
+    "game_ui": {
+      "loading_screen": {
+        "style": "bg-[#050505] flex flex-col items-center justify-center z-50 fixed inset-0",
+        "loader": "animate-spin rounded-full h-16 w-16 border-t-2 border-b-2 border-primary shadow-[0_0_15px_#00F0FF]"
+      },
+      "hud_overlay": {
+        "container": "absolute inset-0 pointer-events-none p-6 flex flex-col justify-between",
+        "score_box": "pointer-events-auto bg-black/40 backdrop-blur-md border-l-4 border-primary px-6 py-2 skew-x-[-10deg]",
+        "health_bar": "h-4 bg-gray-900 border border-white/10 rounded-full overflow-hidden w-64",
+        "health_fill": "h-full bg-gradient-to-r from-pink-600 to-primary transition-all duration-300"
+      }
+    }
+  },
+  "layout_strategies": {
+    "main_menu": "absolute inset-0 flex flex-col items-center justify-center bg-black/80 z-40 backdrop-blur-sm",
+    "shop_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-4 max-w-6xl mx-auto h-[70vh] overflow-y-auto pr-2 custom-scrollbar",
+    "game_canvas": "block w-full h-full object-cover touch-none cursor-none (when active)",
+    "pause_overlay": "absolute inset-0 bg-black/80 backdrop-blur-sm flex flex-col items-center justify-center z-50"
+  },
+  "assets": {
+    "images": {
+      "menu_bg": {
+        "url": "https://images.unsplash.com/photo-1758404196311-70c62a445e9c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwxfHxjeWJlcnB1bmslMjBuZW9uJTIwY2l0eSUyMG5pZ2h0JTIwZnV0dXJpc3RpY3xlbnwwfHx8fDE3NzI0NzI2OTZ8MA&ixlib=rb-4.1.0&q=85",
+        "desc": "Futuristic City Skyscrapers - Use for Main Menu Background with dark overlay"
+      },
+      "game_bg_far": {
+        "url": "https://images.unsplash.com/photo-1748739550781-44dbf5fe0cdd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHw0fHxjeWJlcnB1bmslMjBuZW9uJTIwY2l0eSUyMG5pZ2h0JTIwZnV0dXJpc3RpY3xlbnwwfHx8fDE3NzI0NzI2OTZ8MA&ixlib=rb-4.1.0&q=85",
+        "desc": "Distant Neon City - Use for Parallax Layer 1 (Furthest)"
+      },
+      "game_bg_near": {
+        "url": "https://images.unsplash.com/photo-1748737349845-ad06f733c798?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwzfHxjeWJlcnB1bmslMjBuZW9uJTIwY2l0eSUyMG5pZ2h0JTIwZnV0dXJpc3RpY3xlbnwwfHx8fDE3NzI0NzI2OTZ8MA&ixlib=rb-4.1.0&q=85",
+        "desc": "Neon Street Details - Use for Parallax Layer 2 (Mid-ground)"
+      },
+      "temple_texture": {
+        "url": "https://images.unsplash.com/photo-1701887418633-046a64f64aea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwzfHxhbmNpZW50JTIwc3RvbmUlMjB0ZW1wbGUlMjBydWlucyUyMG5pZ2h0JTIwZ2xvd2luZyUyMHJ1bmVzfGVufDB8fHx8MTc3MjQ3MjY5N3ww&ixlib=rb-4.1.0&q=85",
+        "desc": "Temple Columns - Use as reference for obstacle textures or pillar assets in canvas"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "w-6 h-6 text-primary drop-shadow-[0_0_8px_rgba(0,240,255,0.8)]"
+    }
+  },
+  "technical_implementation": {
+    "canvas_rules": [
+      "Use 'requestAnimationFrame' for the game loop.",
+      "Maintain a fixed time step logic loop to decouple physics from frame rate.",
+      "Use 'ctx.save()' and 'ctx.restore()' when applying glow effects (shadowBlur/shadowColor) to avoid state bleeding.",
+      "Implement a 'Camera' class to handle screen shake and parallax scrolling.",
+      "Preload all images before starting the game loop to prevent flickering."
+    ],
+    "react_integration": [
+      "GameLogic should be in a 'useEffect' hook within the Game component.",
+      "Use 'useRef' to access the <canvas> element.",
+      "UI overlays (Menu, Shop, HUD) should be HTML/React components positioned ABSOLUTELY over the canvas.",
+      "Game state (score, health) should be synced from Canvas Logic to React State (via callbacks) for HUD updates, but LIMIT frequency to avoid re-renders every frame (e.g., throttle score updates)."
+    ],
+    "performance": [
+      "Do not create new objects (GC thrashing) inside the game loop. Object Pooling is MANDATORY for particles and obstacles.",
+      "Use off-screen canvas for expensive static renderings if needed."
+    ]
+  },
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients.",
+    "Don't make generic centered layouts.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters.",
+    "Do NOT apply universal transitions (transition: all).",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Add data-testid to all interactive elements."
+  ],
+  "instructions_to_main_agent": [
+    "1. Setup the project with 'lucide-react' and 'clsx' 'tailwind-merge'.",
+    "2. Create the 'GameEngine' class (Vanilla JS logic) separate from React components.",
+    "3. Build the React UI wrappers (MainMenu, HUD, Shop) using the Glassmorphism styles defined.",
+    "4. Integrate the GameEngine with the React 'GameScreen' component.",
+    "5. Ensure the canvas fills the screen and handles window resizing.",
+    "6. Implement the 'Lost City' theme by drawing neon lines mixed with stone textures in the canvas."
+  ]
+}
